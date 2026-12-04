@@ -1,0 +1,43 @@
+/*
+ * UTILITÁRIOS DE FUNDO
+ * bg-grid e bg-glow vão em uma camada decorativa própria, por exemplo:
+ *   <div aria-hidden="true" class="bg-grid pointer-events-none absolute inset-0 -z-10" />
+ * (o pai precisa de `relative isolate`). Não combinar as duas no mesmo elemento:
+ * ambas usam background-image e a máscara da grade apagaria o brilho.
+ */
+
+/* Grade sutil que desaparece nas bordas */
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(111 155 255 / 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(111 155 255 / 0.07) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+  mask-image: radial-gradient(ellipse 90% 75% at 50% 35%, #000 25%, transparent 100%);
+}
+
+/* Iluminação azul. Posição ajustável: [--glow-x:20%] [--glow-y:60%] */
+@utility bg-glow {
+  background-image:
+    radial-gradient(
+      ellipse 55% 45% at var(--glow-x, 75%) var(--glow-y, 20%),
+      rgb(47 107 255 / 0.24),
+      transparent 70%
+    ),
+    radial-gradient(ellipse 40% 35% at 10% 90%, rgb(29 85 230 / 0.12), transparent 70%);
+}
+
+/*
+ * Grain EXPERIMENTAL: camada fixa sobre toda a tela.
+ * Para testar, adicionar a classe `grain` no elemento raiz; para desligar, remover.
+ */
+@utility grain {
+  &::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}

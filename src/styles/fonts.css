@@ -1,7 +1,7 @@
 /*
  * Fontes auto-hospedadas via Fontsource, somente o subconjunto latino
  * (cobre todo o português). Evita carregar grego, cirílico e vietnamita.
- * Fontes PROVISÓRIAS: trocar aqui e em --font-sans / --font-display (index.css).
+ * Fontes PROVISÓRIAS: trocar aqui e em --font-sans / --font-display (theme.css).
  */
 @font-face {
   font-family: 'Inter Variable';

@@ -1,0 +1,58 @@
+/*
+ * TOKENS DE TEMA (Tailwind v4)
+ * Direção aprovada: preto azulado + azul elétrico, tema exclusivamente escuro.
+ */
+@theme {
+  /* Famílias */
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+
+  /* Escala tipográfica fluida: text-hero, text-title, text-subtitle, text-lead, text-eyebrow */
+  --text-hero: clamp(3.25rem, 18vw, 15rem);
+  --text-hero--line-height: 0.88;
+  --text-hero--letter-spacing: -0.045em;
+  --text-hero--font-weight: 700;
+
+  --text-title: clamp(2rem, 1.2rem + 3.5vw, 4rem);
+  --text-title--line-height: 1.05;
+  --text-title--letter-spacing: -0.03em;
+  --text-title--font-weight: 700;
+
+  --text-subtitle: clamp(1.25rem, 1.1rem + 0.7vw, 1.75rem);
+  --text-subtitle--line-height: 1.25;
+  --text-subtitle--letter-spacing: -0.015em;
+  --text-subtitle--font-weight: 600;
+
+  --text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  --text-lead--line-height: 1.65;
+
+  --text-eyebrow: 0.8125rem;
+  --text-eyebrow--line-height: 1.4;
+  --text-eyebrow--letter-spacing: 0.18em;
+  --text-eyebrow--font-weight: 600;
+
+  /* Superfícies */
+  --color-bg: #070a13;
+  --color-surface: #0d1220;
+  --color-surface-2: #141b2d;
+  --color-border: #1f2941;
+  --color-border-strong: #31406a;
+
+  /* Texto */
+  --color-fg: #f7f9ff;
+  --color-fg-muted: #a7b0c4;
+  --color-fg-subtle: #7d879e;
+
+  /* Azul elétrico */
+  --color-accent: #2f6bff; /* preenchimentos e brilhos */
+  --color-accent-strong: #1d55e6; /* fundo de botão com texto branco / hover */
+  --color-accent-soft: #6f9bff; /* texto e links sobre fundo escuro */
+
+  /* Brilhos */
+  --shadow-glow: 0 0 2rem -0.5rem rgb(47 107 255 / 0.55);
+  --shadow-glow-lg: 0 0 5rem -1rem rgb(47 107 255 / 0.65);
+
+  /* Movimento */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-soft: cubic-bezier(0.65, 0, 0.35, 1);
+}

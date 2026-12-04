@@ -1,5 +1,5 @@
 
-# Rodrigo Celestino | Portfólio
+# Rodrigo C. Ferreira | Portfólio
 
 Portfólio profissional single-page. React 19 + Vite + Tailwind CSS v4.
 

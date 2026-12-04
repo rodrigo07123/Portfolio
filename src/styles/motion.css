@@ -1,0 +1,40 @@
+/*
+ * MOVIMENTO: animate-fade-up, animate-fade-in, animate-glow-pulse
+ * Escalonar entradas com [animation-delay:150ms].
+ * Redução de movimento é tratada globalmente em base.css.
+ */
+@theme {
+  --animate-fade-up: fade-up 0.8s var(--ease-out-expo) both;
+  --animate-fade-in: fade-in 0.8s ease-out both;
+  --animate-glow-pulse: glow-pulse 7s var(--ease-in-out-soft) infinite;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes glow-pulse {
+    0%,
+    100% {
+      opacity: 0.7;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+}

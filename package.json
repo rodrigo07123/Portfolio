@@ -1,9 +1,9 @@
 {
-  "name": "rodrigo-celestino-portfolio",
+  "name": "rodrigo-c-ferreira-portfolio",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Portfólio profissional de Rodrigo Celestino",
+  "description": "Portfólio profissional de Rodrigo C. Ferreira",
   "engines": {
     "node": ">=20.19.0"
   },

@@ -4,7 +4,7 @@ export default function App() {
   return (
     <main className="grid min-h-screen place-items-center p-6">
       <div className="text-center">
-        <h1 className="font-display text-3xl font-semibold text-fg">Rodrigo Celestino</h1>
+        <h1 className="font-display text-3xl font-semibold text-fg">Rodrigo C. Ferreira</h1>
         <p className="mt-2">Fundação do projeto configurada.</p>
       </div>
     </main>
