@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+@import './fonts.css';
+
+/*
+ * TOKENS DE TEMA (Tailwind v4)
+ * Todos os valores abaixo são PROVISÓRIOS, baseados apenas no briefing
+ * (grafite/preto azulado + azul elétrico). A identidade visual será
+ * definida e validada na etapa de revisão visual. Ajustar só aqui.
+ */
+@theme {
+  /* Tipografia (provisória) */
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+
+  /* Superfícies */
+  --color-bg: #0a0d14;
+  --color-surface: #11151f;
+  --color-surface-2: #171c28;
+  --color-border: #232a3b;
+
+  /* Texto */
+  --color-fg: #f5f7fb;
+  --color-fg-muted: #aab2c5;
+  --color-fg-subtle: #7b859c;
+
+  /* Destaque */
+  --color-accent: #3b82f6;
+  --color-accent-strong: #2f6bff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* compensa o header fixo nas âncoras */
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-bg font-sans text-fg-muted antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--color-accent) 35%, transparent);
+    color: var(--color-fg);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
